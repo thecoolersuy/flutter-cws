@@ -38,12 +38,12 @@ class InputTextField extends StatelessWidget {
           icon: Icon(Icons.clear),
         ),
         enabledBorder: OutlineInputBorder(
-          borderSide: BorderSide(color: Color(0xFF052dad), width: 3),
+          borderSide: BorderSide(color: Colors.blue, width: 3),
           borderRadius: BorderRadius.circular(20),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(20),
-          borderSide: BorderSide(color: Color(0xFF052dad), width: 3),
+          borderSide: BorderSide(color: Colors.blue, width: 3),
         ),
         errorBorder: OutlineInputBorder(
           borderSide: BorderSide(color: Colors.deepOrange, width: 3),

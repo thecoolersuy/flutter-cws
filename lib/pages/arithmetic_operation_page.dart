@@ -85,7 +85,7 @@ class _ArithmeticOperationPageState extends State<ArithmeticOperationPage> {
                 width: double.infinity,
                 padding: EdgeInsets.all(15),
                 decoration: BoxDecoration(
-                  color: Color(0xFF052dad),
+                  color: Colors.blue,
                   borderRadius: BorderRadius.circular(15),
                 ),
                 child: Text(
