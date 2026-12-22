@@ -12,7 +12,7 @@ class Button extends StatelessWidget {
       width: double.infinity,
       child: ElevatedButton(
         style: ElevatedButton.styleFrom(
-          backgroundColor: Colors.blue,
+          backgroundColor: Colors.deepOrange,
           elevation: 5,
         ),
         onPressed: onPressed,

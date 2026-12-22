@@ -24,14 +24,21 @@ class _DashboardPageState extends State<DashboardPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.blue,
-        title: Text("Dashboard Page"),
+        backgroundColor: Colors.deepOrange,
+        title: Text(
+          "Dashboard Page",
+          style: TextStyle(
+            fontSize: 24,
+            fontFamily: 'Google Sans Flex Bold',
+            color: Colors.white,
+          ),
+        ),
         centerTitle: true,
       ),
       body: bottomNavigationItems[_selectedIndex],
       bottomNavigationBar: BottomNavigationBar(
         type: .fixed,
-        backgroundColor: Colors.blue,
+        backgroundColor: Colors.deepOrange,
         selectedItemColor: Colors.white,
         unselectedItemColor: Colors.black,
         selectedLabelStyle: TextStyle(fontSize: 15, fontWeight: .w500),
